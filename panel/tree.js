@@ -11,7 +11,7 @@ let demoNumber = 8;
 let selected = null;
 let variant = 'tree';
 const positions = new Map();
-let demoAgents = ['Catalog elves','Hotel snow patrol','Agent sleigh crew','Review workshop','Flight reindeer','Profile presents','Migration mittens','Cookie quality control'].map((title, i) => ({terminalId:`demo-${i}`,title,agent:'demo elf',state:['working','working','waiting','done'][i%4],stateStartedAt:i}));
+let demoAgents = ['Catalog elves','Hotel snow patrol','Agent sleigh crew','Review workshop','Flight reindeer','Profile presents','Migration mittens','Cookie quality control'].map((title, i) => ({terminalId:`demo-${title.toLowerCase().replaceAll(" ","-")}`,title,agent:'demo elf',state:['working','working','waiting','done'][i%4],stateStartedAt:i}));
 const lines = [];
 const slots = [];
 for (const [start, end] of [[0,7],[4,11],[8,16]]) {

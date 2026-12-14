@@ -2,6 +2,14 @@
 
 An Orca sidebar plugin with two ASCII views: a Christmas tree and a Hanukkah menorah.
 
+## Screenshots
+
+Both screenshots show sample workers in the actual Orca panel. They contain no live workspace or worker names.
+
+| Christmas tree | Menorah |
+|---|---|
+| <img src="docs/images/tree.png" width="320" alt="ASCII Christmas tree with green, amber and blue worker lights, gold garlands, and sample workers in Orca"> | <img src="docs/images/menorah.png" width="320" alt="ASCII nine-branch menorah with green, amber and blue worker lights and sample workers in Orca"> |
+
 ## Install
 
 Use a current Orca desktop release with the `orca` CLI available. No Bun, Node.js or build is necessary to install the plugin.
