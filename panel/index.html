@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worker Wonderland</title><link rel="stylesheet" href="tree.css">
+</head><body><main>
+<header><span class="eyebrow">NORTH POLE / COMPUTE DIVISION</span><div class="wordmark" aria-label="Worker Wonderland">WORKER<br><span>WONDERLAND</span></div><p class="tagline">'O worker tree, 'O worker tree.</p></header>
+<section class="scope"><div><span class="live-dot"></span><strong id="mode-label">CONNECTING</strong></div><button id="demo-toggle" type="button">Try demo</button></section>
+<p id="workspace">Reading the current workspace…</p><div id="counts" class="counts" aria-live="polite"></div>
+<nav class="variants" aria-label="Decoration"><button id="variant-tree" aria-pressed="true">Tree</button><button id="variant-menorah" aria-pressed="false">Menorah</button></nav>
+<section class="tree-stage" aria-label="Worker lights"><div class="snow" aria-hidden="true">.     +            .        +         .</div><div class="star" id="tree-star" aria-hidden="true">*</div><pre id="tree" aria-label="Each colored light represents one worker"></pre><div class="gifts" id="gifts" aria-hidden="true"><span>[+]</span>  <span>[#]</span>  <span>[+]</span></div><p id="tree-caption">Decorating the branches…</p></section>
+<div class="demo-controls" id="demo-controls" hidden><button id="add-light">+ Add elf</button><button id="remove-light">− Remove elf</button><span>Click a demo light to change its state.</span></div>
+<p id="error" role="status" hidden></p>
+<section class="legend" aria-label="Light colors"><span><i class="working"></i>Working</span><span><i class="waiting"></i>Needs you</span><span><i class="done"></i>Finished</span></section>
+<section class="roster"><div class="roster-heading"><h1>On the branches</h1><label><input id="show-done" type="checkbox"> Show finished</label></div><ul id="workers"></ul></section>
+<footer><span id="footer-copy">Silent night. Busy branches.</span><small>Live state from Orca · Current workspace only</small></footer>
+</main><script type="module" src="tree.js"></script></body></html>

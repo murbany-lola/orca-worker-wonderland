@@ -1,0 +1,5 @@
+node_modules/
+.orca/
+preview.html
+preview-*.png
+.DS_Store
